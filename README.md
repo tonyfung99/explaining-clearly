@@ -12,6 +12,10 @@ The idea comes from [Andrej Karpathy's post](https://x.com/karpathy/status/21058
 
 The skill triggers on "explain", "walk me through", "how does X work", "summarize this change", and similar requests.
 
+Use the same skill to edit explainer docs or restate a technical answer in
+plain language. For an existing explainer, keep the repo's format and use the
+writing pass on the changed sections.
+
 ## Install
 
 ```bash

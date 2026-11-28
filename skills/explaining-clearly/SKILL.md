@@ -1,6 +1,6 @@
 ---
 name: explaining-clearly
-description: Use when explaining a topic, concept, codebase area, implementation, design, decision, diff, bug, or how something works end to end — any answer whose main job is to make the reader understand, not to change code. Triggers include "explain", "walk me through", "how does X work", "what does this do", "why does", "summarize this change", "teach me".
+description: Explain a concept, code path, design, decision, diff, or bug. Use for "explain", "walk me through", "how does this work", "teach me", plain-language rewrites, explainer docs, and editing explanation drafts.
 ---
 
 # Explaining Clearly
@@ -25,6 +25,8 @@ Choose from what the explanation contains. Use the highest row that matches.
 | One idea, one answer, one fact | **STE prose** only, ≤ ~150 words |
 
 If the user names a medium ("just tell me", "draw it", "make a page"), use theirs.
+When updating an existing explainer, use its current medium, structure, and
+repo-specific checks. Apply the writing pass to the changed sections.
 
 ### Web page
 
@@ -75,6 +77,25 @@ always allowed; a longer sentence is fine when splitting it breaks one tight ide
 
 State uncertainty plainly: "I did not read `lib/llm`. This part is from the call
 site." Do not hedge every sentence.
+
+## Step 3 — Edit and restate
+
+- Remove stock openings, generic endings, filler, decorative emphasis,
+  empty transitions, and claims that could describe any project.
+- Replace vague claims with the actor, action, result, or measurement.
+  Name sources when an attribution backs a claim.
+- Keep meaningful conditions, constraints, code identifiers, and citations.
+  Edit prose without changing behavior claims or runnable examples.
+- When asked to restate an answer simply, lead with the answer in everyday
+  words. Keep the condition or consequence the reader needs to act. Define
+  necessary technical terms once.
+- For an explainer refresh, run this pass after checking the claims against
+  current code and tests. Keep a short reader-facing recap in the handoff.
+
+The editing and plain-language passes adapt pstack's
+[unslop](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) and
+[bro](https://github.com/cursor/plugins/tree/main/pstack/skills/bro).
+See the [MIT notice](references/pstack-LICENSE).
 
 ## Quick self-check before sending
 
